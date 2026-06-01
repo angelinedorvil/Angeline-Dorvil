@@ -22,4 +22,4 @@ Because my commercial SaaS product and my advanced healthcare microservices (lik
 
 #### Let's Connect
 * [LinkedIn Profile](https://linkedin.com/in/angelinedorvil)[cite: 1]
-* Email: angelinedorvil@outlook.com[cite: 1]
+* Email: angelinedorvil@outlook.com[cite: 2]
